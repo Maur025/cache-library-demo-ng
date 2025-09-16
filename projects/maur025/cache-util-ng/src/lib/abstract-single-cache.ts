@@ -1,7 +1,7 @@
-import AbstractCache from './abstract-cache';
+import { AbstractCache } from './abstract-cache';
 import { BaseData } from './schema/base-data';
 
-export default abstract class AbstractSingleCache<E extends BaseData> extends AbstractCache<E> {
+export abstract class AbstractSingleCache<E extends BaseData> extends AbstractCache<E> {
   /**
    * Adds a new entity to the cache by its ID.
    *

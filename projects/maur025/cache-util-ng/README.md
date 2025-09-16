@@ -1,63 +1,38 @@
-# CacheUtilNg
+# How to Install Cache-Util-Ng
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.0.
+En: You can install this library using your preferred package manager: **pnpm**, **yarn**, or **npm**.
 
-## Code scaffolding
+Es: Puedes instalar esta librería usando tu manejador de paquetes preferido: **pnpm**, **yarn** o **npm**.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Using pnpm
 
 ```bash
-ng generate --help
+pnpm add @maur025/cache-util-ng
 ```
 
-## Building
-
-To build the library, run:
+## Using yarn
 
 ```bash
-ng build cache-util-ng
+yarn add @maur025/cache-util-ng
 ```
 
-This command will compile your project, and the build artifacts will be placed in the `dist/` directory.
-
-### Publishing the Library
-
-Once the project is built, you can publish your library by following these steps:
-
-1. Navigate to the `dist` directory:
-   ```bash
-   cd dist/cache-util-ng
-   ```
-
-2. Run the `npm publish` command to publish your library to the npm registry:
-   ```bash
-   npm publish
-   ```
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+## Using npm
 
 ```bash
-ng test
+npm i @maur025/cache-util-ng
 ```
 
-## Running end-to-end tests
+---
 
-For end-to-end (e2e) testing, run:
+# Cache-Util-Ng build
 
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- Este proyecto fue generado con [Angular CLI]
+- Se uso pnpm como manejador de paquetes
+- Se usaron las caracteristicas de workspaces de Angular CLI
+- Se uso ng generate library para crear la libreria
+- Se agrego el codigo de una funcion que tenia disponible en otro proyecto
+- La configuracion ya viene por defecto por parte de angular.
+- Se ejecuto pnpm build para generar la libreria
+- Se usaron los comandos de npm como **npm version patch** para actualizar la version de la libreria
+- Se uso **npm publish --access public** para publicar la libreria en npm
+- Use mi cuenta de npm, para probar.

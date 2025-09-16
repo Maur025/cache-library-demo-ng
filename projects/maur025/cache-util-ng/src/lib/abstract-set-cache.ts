@@ -1,8 +1,8 @@
-import AbstractCache from './abstract-cache';
+import { AbstractCache } from './abstract-cache';
 import { ManySetRequest } from './schema/many-set-request';
 import { operationOpt } from './schema/operation';
 
-export default abstract class AbstractSetCache<E> extends AbstractCache<Set<E>> {
+export abstract class AbstractSetCache<E> extends AbstractCache<Set<E>> {
   /**
    * Retrieves an entity set by its ID from the cache.
    *
