@@ -3,7 +3,7 @@
  *
  * @template E - The type of data.
  */
-export default abstract class AbstractCache<E> {
+export abstract class AbstractCache<E> {
   /**
    * Returns the internal map used to store the cached data.
    *
