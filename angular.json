@@ -3,5 +3,31 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
+    "@maur025/cache-util-ng": {
+      "projectType": "library",
+      "root": "projects/maur025/cache-util-ng",
+      "sourceRoot": "projects/maur025/cache-util-ng/src",
+      "prefix": "lib",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/maur025/cache-util-ng/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/maur025/cache-util-ng/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:karma",
+          "options": {
+            "tsConfig": "projects/maur025/cache-util-ng/tsconfig.spec.json"
+          }
+        }
+      }
+    }
   }
 }
